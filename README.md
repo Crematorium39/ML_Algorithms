@@ -1,4 +1,3 @@
-### 🤖 Scikit-Learn
+## 🤖 Scikit-Learn
 
 Ce dossier regroupe les implémentations des algorithmes populaires de Machine Learning de la bibliothèque **`scikit-learn`**.
----
