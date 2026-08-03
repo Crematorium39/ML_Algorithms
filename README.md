@@ -1,2 +1,4 @@
-# ML_Algorithms
-Code repository and logic details for popular machine learning algorithms
+# 🤖 Scikit-Learn - Versions optimisées
+
+Ce dossier regroupe les implémentations des algorithmes populaires de Machine Learning de la bibliothèque **`scikit-learn`**.
+---
