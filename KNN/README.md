@@ -42,9 +42,9 @@ La performance de KNN dépend fortement du choix de la métrique de distance. Vo
 | Métrique | Formule (pour 2 points A et B) | Analogie | Cas d'usage |
 | :--- | :--- | :--- | :--- |
 | **Euclidienne (p=2)** | $\sqrt{\sum (A_i - B_i)^2}$ | La distance "à vol d'oiseau" | Idéale pour des données continues homogènes. |
-| **Manhattan (p=1)** | $\{sum |A_i - B_i|}$ | La distance parcourue en taxi dans une ville (blocs). | Utile pour des données avec beaucoup de dimensions (plus robuste que l'Euclidienne). |
-| **Chebyshev (p=∞)** | $\{max |A_i - B_i|$} | Le déplacement du roi aux échecs. | Utilisée quand seule la plus grande différence compte. |
-| **Minkowski** | $\left( \{sum |A_i - B_i|^p \right)^{1/p}}$ | **Généralisation** : avec `p=1` = Manhattan, `p=2` = Euclidienne. | Permet de tester facilement plusieurs métriques via un seul paramètre. |
+| **Manhattan (p=1)** | $\sum \|A_i - B_i\|$ | La distance parcourue en taxi dans une ville (blocs). | Utile pour des données avec beaucoup de dimensions (plus robuste que l'Euclidienne). |
+| **Chebyshev (p=∞)** | $\max \|A_i - B_i\|$ | Le déplacement du roi aux échecs. | Utilisée quand seule la plus grande différence compte. |
+| **Minkowski** | $\left( \sum \|A_i - B_i\|^p \right)^{1/p}$ | **Généralisation** : avec `p=1` = Manhattan, `p=2` = Euclidienne. | Permet de tester facilement plusieurs métriques via un seul paramètre. |
 
 **⚠️ Attention** : Si `p < 1`, la formule de Minkowski ne respecte plus l'inégalité triangulaire et cesse d'être une métrique valide.
 
