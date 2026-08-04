@@ -40,8 +40,7 @@ Vous ramassez un fruit inconnu. Comment l'algorithme devine ce que c'est ?
    * Voisin 1 : Fraise de 20g (très proche)
    * Voisin 2 : Fraise de 15g (très proche)
    * Voisin 3 : Pomme de 180g (plus loin)
-3. **Vote :** 2 Fraises contre 1 Pomme $
-ightarrow$ **C'est une Fraise !** 🍓
+3. **Vote :** 2 Fraises contre 1 Pomme => **C'est une Fraise !** 🍓
 
 ---
 
@@ -89,19 +88,14 @@ Vous pouvez ajuster le comportement du KNN avec quelques paramètres clés :
   * Choisir entre `'euclidean'`, `'manhattan'`, `'chebyshev'` ou `'minkowski'`.
 
 * **`p` : Le paramètre pour Minkowski**
-  * S'utilise quand `metric='minkowski'` (`p=1` $
-ightarrow$ Manhattan, `p=2` $
-ightarrow$ Euclidienne).
-
+  * S'utilise quand `metric='minkowski'` (`p=1` => Manhattan, `p=2` => Euclidienne).
 ---
 
 ## ⚠️ Le piège classique : La Normalisation (Scaling) !
 
 Imaginez qu'on compare deux personnes selon 2 critères :
-* Leur **Âge** (entre 18 et 90 ans $
-ightarrow$ écart max de 72)
-* Leur **Salaire annuel** (entre 20 000 € et 100 000 € $
-ightarrow$ écart de dizaines de milliers !)
+* Leur **Âge** (entre 18 et 90 ans => écart max de 72)
+* Leur **Salaire annuel** (entre 20 000 € et 100 000 € => écart de dizaines de milliers !)
 
 Sans correction, l'écart de salaire va **écraser complètement** l'écart d'âge dans la formule de distance. L'âge deviendra totalement invisible pour l'algorithme !
 
